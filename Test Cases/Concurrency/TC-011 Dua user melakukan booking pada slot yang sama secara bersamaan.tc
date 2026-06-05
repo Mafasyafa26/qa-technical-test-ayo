@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-011 Dua user melakukan booking pada slot yang sama secara bersamaan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7dbd7a93-6b3f-4314-ae8f-fbb518759249</testCaseGuid>
+</TestCaseEntity>

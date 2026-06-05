@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-010 Validasi harga booking di database</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0ec3ad6b-3e9a-4c52-b82e-3328e25cf588</testCaseGuid>
+</TestCaseEntity>

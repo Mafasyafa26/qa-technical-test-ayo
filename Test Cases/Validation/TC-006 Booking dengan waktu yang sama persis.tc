@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-006 Booking dengan waktu yang sama persis</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c23cdab8-b4f3-4e2b-862e-58c8cfd3ecfb</testCaseGuid>
+</TestCaseEntity>

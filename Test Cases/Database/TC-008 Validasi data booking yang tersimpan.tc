@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-008 Validasi data booking yang tersimpan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8885c36a-d67f-43be-abf9-365c062fb346</testCaseGuid>
+</TestCaseEntity>

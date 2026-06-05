@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-005 Booking pada venue berbeda di waktu yang sama</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6eec2c0d-e359-4652-8e12-ad1bd9603291</testCaseGuid>
+</TestCaseEntity>

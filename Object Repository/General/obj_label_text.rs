@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>obj_label_text</name>
+   <tag></tag>
+   <elementGuidId>1e2b5fd5-2b95-4f0f-a94e-6c8cd950616f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//label[normalize-space(text())='${text}']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//label[normalize-space(text())='${text}']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+</WebElementEntity>

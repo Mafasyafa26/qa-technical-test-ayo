@@ -1,0 +1,3 @@
+VenueID,BookingDate,StartTime,EndTime,ExpectedErrorMessage
+15,2022-12-10,09:00,11:00,Venue is already booked for the selected time.
+15,2022-12-10,10:00,12:00,Time slot overlaps with an existing booking.

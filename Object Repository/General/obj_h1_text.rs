@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>obj_h1_text</name>
+   <tag></tag>
+   <elementGuidId>7df739c4-bbf8-4d01-b901-4c0664488f84</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//h1[normalize-space(text())='${text}']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//h1[normalize-space(text())='${text}']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+</WebElementEntity>

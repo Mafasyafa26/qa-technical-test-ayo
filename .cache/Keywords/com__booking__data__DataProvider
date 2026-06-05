@@ -1,0 +1,10 @@
+{
+  "keywordFileContentHash": "952AE5AF4E701AB7CA3AAC9176B1D27F",
+  "keywordClasses": [
+    {
+      "name": "com.booking.data.DataProvider",
+      "keywordMethods": []
+    }
+  ],
+  "javadocParsed": true
+}

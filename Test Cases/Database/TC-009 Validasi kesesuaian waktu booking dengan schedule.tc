@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-009 Validasi kesesuaian waktu booking dengan schedule</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b512b21d-a3b8-4b76-9112-308e673ffbc4</testCaseGuid>
+</TestCaseEntity>

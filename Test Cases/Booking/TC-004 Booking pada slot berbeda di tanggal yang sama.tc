@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-004 Booking pada slot berbeda di tanggal yang sama</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7f74ca07-9edd-4d82-8b75-12ed1f2e9ed3</testCaseGuid>
+</TestCaseEntity>

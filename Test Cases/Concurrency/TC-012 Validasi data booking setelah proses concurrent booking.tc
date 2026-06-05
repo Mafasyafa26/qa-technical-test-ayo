@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-012 Validasi data booking setelah proses concurrent booking</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ca94157b-1332-48d6-b663-cc3e1580d275</testCaseGuid>
+</TestCaseEntity>

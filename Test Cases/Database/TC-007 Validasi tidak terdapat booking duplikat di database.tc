@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-007 Validasi tidak terdapat booking duplikat di database</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c6298203-39cf-49b8-bafa-83d810cf5c8b</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-003 Booking slot yang sudah digunakan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e38aed5b-d56c-46d5-8523-9462031e1be1</testCaseGuid>
+</TestCaseEntity>
